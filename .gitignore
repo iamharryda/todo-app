@@ -1,0 +1,53 @@
+# --- Binaries and Tooling ---
+# Compiled binaries (CPU/OS specific)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Specific binary output (if you build to a 'bin' or 'out' folder)
+bin/
+out/
+# If you name your binary the same as your project, add it here:
+/my-app-name
+
+# --- Dependencies ---
+# Go modules are tracked via go.mod and go.sum. 
+# We usually ignore the vendor directory unless your team specifically 
+# wants to check in all dependency source code.
+vendor/
+
+# --- Testing and Coverage ---
+*.test
+*.out
+coverage.txt
+profile.out
+
+# --- Environment and Secrets (CRITICAL) ---
+# Never commit your actual secrets!
+.env
+.env.local
+.env.*.local
+config.yaml
+!config.example.yaml
+
+# --- Editor / IDE ---
+# JetBrains (GoLand/IntelliJ)
+.idea/
+*.iwb
+*.iws
+
+# VS Code
+.vscode/
+# Ignore history files if using the local history extension
+.history/
+
+# Vim
+*~
+*.swp
+*.swo
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
